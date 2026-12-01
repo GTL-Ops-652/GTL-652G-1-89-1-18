@@ -24,6 +24,15 @@
    "xlsx": "../closes/2026-10/Goettl LV Warehouse and Fleet 2026-10-01 to 2026-10-31 - Accounting.xlsx",
    "answered": 99.57752828654006,
    "branch_total": 720843.54
+  },
+  {
+   "month": "2026-11",
+   "asof": "2026-11-30",
+   "filed": "2026-12-01",
+   "url": "../closes/2026-11/",
+   "xlsx": "../closes/2026-11/Goettl LV Warehouse and Fleet 2026-11-01 to 2026-11-30 - Accounting.xlsx",
+   "answered": 96.39599352150599,
+   "branch_total": 712971.67
   }
  ]
 }

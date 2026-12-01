@@ -1305,5 +1305,40 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-11-28"
+ },
+ "adj|2026-11-27|3494|Plumbing Equipment": {
+  "note": "victoria russell adjustments for ghost inventory zz archiving",
+  "ts": 1796081092220,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-11-30"
+ },
+ "adj|2026-11-27|3507|Vegas HVAC Warehouse": {
+  "note": "EOM count 1077",
+  "ts": 1796081108729,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-11-30"
+ },
+ "adj|2026-11-27|3509|Vegas Safety Stock": {
+  "note": "EOM count adjustment for equipment pad in wrong warehouse location",
+  "ts": 1796081122978,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-11-30"
+ },
+ "fleet|anom|2026-11-29|D06767": {
+  "note": "insulation adjustments",
+  "ts": 1796081151332,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-11-30"
+ },
+ "adj|2026-11-27|3477|LAS-546038-INS-P_501 Austyn Wood": {
+  "note": "victoria russell ghost inventory adjustment for zz archives",
+  "ts": 1796081183035,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-11-30"
  }
 }
