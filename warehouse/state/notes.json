@@ -1340,5 +1340,117 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-11-30"
+ },
+ "adj|2026-12-02|3422|Vegas Safety Stock": {
+  "note": "adding in pads from cleaned out truck",
+  "ts": 1796397405674,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3463|Vegas HVAC Warehouse": {
+  "note": "adjusting hvac warehouse for true inventory count integration kits",
+  "ts": 1796397447798,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3494|Plumbing Equipment": {
+  "note": "victoria russell ghost inventory adjustment for ZZ archive",
+  "ts": 1796397484636,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3507|Vegas HVAC Warehouse": {
+  "note": "adjustment for EOM count 1077",
+  "ts": 1796397514404,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3509|Vegas Safety Stock": {
+  "note": "EOM count adjustment for equipment pad in wrong warehouse location",
+  "ts": 1796397534358,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "fleet|anom|2026-12-03|546038": {
+  "note": "inventory count and replenishment for 501",
+  "ts": 1796397619062,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "fleet|anom|2026-12-03|D06767": {
+  "note": "ghost inventory fixed on count 1082",
+  "ts": 1796397806930,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3413|LAS-543096-SVC-H_134 Joe Murillo": {
+  "note": "truck count adjustment",
+  "ts": 1796398089639,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3514|Default Truck / New Hire": {
+  "note": "ghost inventory fix on default truck location",
+  "ts": 1796398123255,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3457|LAS-D31734-INS-H_290 Ardian Ceroni": {
+  "note": "inventory truck count adjustment",
+  "ts": 1796398142295,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3420|LAS-D06954-INS-H_283 Marcos Flores Sandoval": {
+  "note": "Package Unit from PO- 562616-007 Ghost Inventory",
+  "ts": 1796398162139,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3477|LAS-546038-INS-P_501 Austyn Wood": {
+  "note": "Victoria Russell ghost inventory for zz archive items",
+  "ts": 1796398192696,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-03|3515|LAS-546038-INS-P_501 Austyn Wood": {
+  "note": "inventory count adjustment",
+  "ts": 1796398215655,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3468|LAS-114029-EMT-P_548 Tirso Dominguez": {
+  "note": "removal of truck stock template, returnable items on return 12420",
+  "ts": 1796398234735,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3465|LAS-578184-SVC-P_409 N/A": {
+  "note": "inventory count adjustment",
+  "ts": 1796398261096,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
+ },
+ "adj|2026-12-02|3464|LAS-113220-INS-P_424 N/A": {
+  "note": "inventory count adjustment",
+  "ts": 1796398292183,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-04"
  }
 }
