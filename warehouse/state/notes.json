@@ -1466,5 +1466,47 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-12-09"
+ },
+ "fleet|anom|2026-12-08|114072": {
+  "note": "wrong inventory location selected, has been updated",
+  "ts": 1796832770015,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-09"
+ },
+ "fleet|anom|2026-12-09|D06948": {
+  "note": "insulation transfer",
+  "ts": 1796912908926,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-10"
+ },
+ "fleet|anom|2026-12-09|543293": {
+  "note": "this was from a correction on a field PO with the wrong inventory location",
+  "ts": 1796912943769,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-10"
+ },
+ "fleet|anom|2026-12-09|114072": {
+  "note": "PO inventory location to truck instead of job holding warehouse, was corrected",
+  "ts": 1797006981533,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-11"
+ },
+ "fleet|added|2026-12-09|204253": {
+  "note": "truck template added to new vehicle",
+  "ts": 1796913269563,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-10"
+ },
+ "fleet|added|2026-12-09|204237": {
+  "note": "template added to new vehicle",
+  "ts": 1796913389002,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-10"
  }
 }
