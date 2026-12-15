@@ -1508,5 +1508,19 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-12-10"
+ },
+ "adj|2026-12-10|3525|LAS-A12563-INS-H_295 Cipriano Lerma": {
+  "note": "truck inventory count adjustment",
+  "ts": 1797266903036,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-14"
+ },
+ "adj|2026-12-10|3527|LAS-A12557-INS-H_296 Erick Menjivar": {
+  "note": "truck inventory count adjustment",
+  "ts": 1797266974290,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-14"
  }
 }
