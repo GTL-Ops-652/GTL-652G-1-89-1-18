@@ -1522,5 +1522,33 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-12-14"
+ },
+ "adj|2026-12-14|3525|LAS-A12563-INS-H_295 Cipriano Lerma": {
+  "note": "truck inventory count adjustment",
+  "ts": 1797866348821,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-21"
+ },
+ "adj|2026-12-18|3541|LAS-578135-SVC-P_517 Stevo Trevilla": {
+  "note": "truck inventory count adjustment",
+  "ts": 1797866361803,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-21"
+ },
+ "adj|2026-12-16|3538|LAS-113968-CFT-H_117 Taylor Fryar": {
+  "note": "truck inventory count adjustment",
+  "ts": 1797866375615,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-21"
+ },
+ "adj|2026-12-14|3527|LAS-A12557-INS-H_296 Erick Menjivar": {
+  "note": "truck inventory count adjustment",
+  "ts": 1797866386849,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-21"
  }
 }
