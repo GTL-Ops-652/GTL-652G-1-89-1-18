@@ -1550,5 +1550,51 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-12-21"
+ },
+ "adj|2026-12-21|3544|Plumbing Equipment": {
+  "note": "added in Etoilets from reno",
+  "ts": 1798041822558,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-23"
+ },
+ "fleet|reassign|2026-12-21|546016": {
+  "note": "adjustment for truck inventory count",
+  "ts": 1798041875653,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-23"
+ },
+ "fleet|reassign|2026-12-21|509663": {
+  "note": "truck change techs vehicle in shop",
+  "ts": 1798043135988,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-23"
+ },
+ "adj|2026-12-02|3464|LAS-113220-INS-P_424 Seth Hoke": {
+  "note": "inventory truck count adjustment",
+  "ts": 1798042090391,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-23"
+ },
+ "fleet|reassign|2026-12-21|A15875": {
+  "note": "truck change techs vehicle in shop",
+  "ts": 1798043134737
+ },
+ "fleet|reassign|2026-12-21|546036": {
+  "note": "truck change techs vehicle in shop",
+  "ts": 1798043138109,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-23"
+ },
+ "adj|2026-12-21|3543|GOETTL WAREHOUSE JOB HOLDING": {
+  "note": "returned to vegas safety stock, adjusted to correct warehouse location",
+  "ts": 1798043218849,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-23"
  }
 }
