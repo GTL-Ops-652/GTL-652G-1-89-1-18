@@ -1596,5 +1596,47 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-12-23"
+ },
+ "adj|2026-12-22|3544|Plumbing Equipment": {
+  "note": "Toilets from reno added into inventory",
+  "ts": 1798471398674,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-28"
+ },
+ "adj|2026-12-23|3543|Vegas Safety Stock": {
+  "note": "fixing pad count for returned pads",
+  "ts": 1798471441847,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-28"
+ },
+ "adj|2026-12-23|3548|LAS-113923-SVC-H_102 Jeremiah Johnson": {
+  "note": "adjustment for truck inventory count",
+  "ts": 1798471500548,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-28"
+ },
+ "adj|2026-12-22|3545|LAS-A94361-INS-P_543 Seth Benson": {
+  "note": "adjustment for vehicle inventory count for new hire",
+  "ts": 1798471535733,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-28"
+ },
+ "adj|2026-12-22|3546|LAS-D06642-INS-H_286 Javier Solis": {
+  "note": "adjustment for vehicle inventory count",
+  "ts": 1798471571327,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-28"
+ },
+ "adj|2026-12-22|3547|LAS-A15877-INS-H_299 Arturo Felix Murillo": {
+  "note": "adjustment for vehicle inventory count",
+  "ts": 1798471626872,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-28"
  }
 }
