@@ -1638,5 +1638,40 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-12-28"
+ },
+ "fleet|anom|2026-12-29|113923": {
+  "note": "truck replenishment after inventory count",
+  "ts": 1798644330066,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-30"
+ },
+ "fleet|anom|2026-12-29|509682": {
+  "note": "template change from service to install, see return 12543 for returned stock",
+  "ts": 1798644652091,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-30"
+ },
+ "fleet|anom|2026-12-29|543096": {
+  "note": "replenishment of truck stock",
+  "ts": 1798644738607,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-30"
+ },
+ "fleet|reassign|2026-12-29|509682": {
+  "note": "truck replenishment after template change and count",
+  "ts": 1798644794088,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-30"
+ },
+ "adj|2026-12-29|3552|LAS-509682-INS-P_454 N/A": {
+  "note": "truck template change see return 12543 for returned product",
+  "ts": 1798644858622,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-30"
  }
 }
