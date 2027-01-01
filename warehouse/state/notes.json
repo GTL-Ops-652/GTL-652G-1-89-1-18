@@ -1673,5 +1673,40 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-12-30"
+ },
+ "adj|2026-12-30|3553|Vegas Plumbing Warehouse": {
+  "note": "EOM inventory count adjustment",
+  "ts": 1798741328800,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-31"
+ },
+ "adj|2026-12-30|3554|Plumbing Equipment": {
+  "note": "EOM inventory count adjustment",
+  "ts": 1798741340917,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-31"
+ },
+ "adj|2026-12-30|3555|Vegas HVAC Warehouse": {
+  "note": "EOM inventory count adjustment",
+  "ts": 1798741358280,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-31"
+ },
+ "fleet|reassign|2026-12-30|543098": {
+  "note": "Techs truck in shop put in temporary vehicle",
+  "ts": 1798741388221,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-31"
+ },
+ "adj|2026-12-30|3552|LAS-509682-INS-P_454 N/A": {
+  "note": "adjustment for vehicle count after changing templates from service to install",
+  "ts": 1798741453392,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2026-12-31"
  }
 }
