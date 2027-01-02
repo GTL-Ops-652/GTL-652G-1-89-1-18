@@ -1708,5 +1708,40 @@
   "approved": true,
   "by": "unsigned",
   "at": "2026-12-31"
+ },
+ "adj|2026-12-31|3557|Vegas Safety Stock": {
+  "note": "adjustment for EOM inventory count 1122",
+  "ts": 1798839103699,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2027-01-01"
+ },
+ "adj|2026-12-31|3558|Vegas HVAC Warehouse": {
+  "note": "adjustment for EOM count",
+  "ts": 1798839190599,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2027-01-01"
+ },
+ "fleet|reassign|2026-12-31|578111": {
+  "note": "tech vehicle in shop transferred to temporary vehicle",
+  "ts": 1798839340961,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2027-01-01"
+ },
+ "fleet|anom|2026-12-31|D06948": {
+  "note": "insulation transfer",
+  "ts": 1798839391169,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2027-01-01"
+ },
+ "fleet|reassign|2026-12-31|A12572": {
+  "note": "tech vehicle in shop transferred to temp vehicle",
+  "ts": 1798839411827,
+  "approved": true,
+  "by": "unsigned",
+  "at": "2027-01-01"
  }
 }
